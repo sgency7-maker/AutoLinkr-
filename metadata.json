@@ -1,0 +1,5 @@
+{
+  "name": "AutoLinkr",
+  "description": "A Fiverr-like global marketplace that connects AI automation agencies with business owners, built with React, Tailwind CSS, and Supabase.",
+  "requestFramePermissions": []
+}
